@@ -1,4 +1,4 @@
-defmodule CalorieCounting.MixProject do
+defmodule CALORIE_COUNTING.MixProject do
   use Mix.Project
 
   def project do
