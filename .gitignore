@@ -1,0 +1,11 @@
+# Editor / IDE
+/.idea/
+.vscode/
+.elixir_ls/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Each year's umbrella project keeps its own .gitignore for Mix
+# artifacts (_build/, deps/, cover/, doc/, *.beam, erl_crash.dump).
