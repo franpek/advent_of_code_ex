@@ -1,9 +1,9 @@
-defmodule Example.MixProject do
+defmodule D09DiskFragmenter.MixProject do
   use Mix.Project
 
   def project do
     [
-      app: :d00_example,
+      app: :d09_disk_fragmenter,
       version: "0.1.0",
       build_path: "../../_build",
       config_path: "../../config/config.exs",
