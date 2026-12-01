@@ -1,35 +1,38 @@
-defmodule D01DustyShed do
+defmodule DustyShed do
   @moduledoc """
-  Advent of Code 2026 — Day 1: Dusty Shed.
-  https://adventofcode.com/2026/day/1
+  Documentation for `DustyShed`.
   """
 
   @doc """
-  Part 1.
+  Method to find the IDs of the gizmos, contraptions and apparatuses, knowing that they are the three most common IDs
+  in the list, and multiply them together
 
-  The puzzle statement says the example gives 186276 (76 * 57 * 43). Once this is solved,
-  add the doctest:
+  ## Examples
 
-      D01DustyShed.part1("files/example.txt")
+      iex> DustyShed.multiply_most_common("files/example.txt")
       186276
 
-  """
-  def part1(path) do
-    _lines = read_lines(path)
-    :todo
-  end
+      iex> DustyShed.multiply_most_common("files/sample.txt")
+      136963232
 
-  @doc """
-  Part 2.
   """
-  def part2(path) do
-    _lines = read_lines(path)
-    :todo
-  end
+  def multiply_most_common(path) do
+    input =
+      File.read!(path)
+      |> String.split("\n", trim: true)
+      |> Enum.map(&String.to_integer/1)
 
-  defp read_lines(path) do
-    path
-    |> File.read!()
-    |> String.split(~r/\R/, trim: true)
+    sorted_freqs =
+      input
+      |> Enum.frequencies()
+      |> Enum.sort_by(fn {_num, count} -> count end, :desc)
+
+    most_common =
+      sorted_freqs
+      |> Enum.take(3)
+
+    most_common
+    |> Enum.map(fn {n, _t} -> n end)
+    |> Enum.product()
   end
 end
