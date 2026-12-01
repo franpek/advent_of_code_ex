@@ -9,6 +9,7 @@ speed contest, or to challenge each other.
 
 This repository consolidates what used to be four separate repositories
 (`advent_of_code_22_ex` … `advent_of_code_25_ex`), with their full commit history preserved.
+From 2026 on, new years are added directly here.
 
 ## Structure
 
@@ -25,6 +26,7 @@ are independent: no shared dependencies, no shared build, nothing to configure a
 ├── 2023/
 ├── 2024/
 ├── 2025/
+├── 2026/
 └── README.md               # you are here
 ```
 
@@ -47,6 +49,7 @@ App naming changed over the years and has been left as it was in each original r
 
 | Year | Puzzles | Last solved | Project |
 | ---- | ------- | ----------- | ------- |
+| 2026 | day 1 (in progress) | — | [`2026/`](2026) |
 | 2025 | days 1–10 | day 10, part 1 | [`2025/`](2025) |
 | 2024 | days 1–11 | day 11, part 1 | [`2024/`](2024) |
 | 2023 | days 1–9  | day 9          | [`2023/`](2023) |
@@ -54,12 +57,25 @@ App naming changed over the years and has been left as it was in each original r
 
 Each year's own `README.md` has its original notes and star count.
 
+## Starting a new day
+
+From 2026 on, each year has a template app at `apps/d00_example`. To start a day, copy it
+and rename it:
+
+```sh
+cd 2026/apps
+cp -r d00_example d02_puzzle_name
+# rename D00Example / d00_example in mix.exs, lib/, test/ and .gitignore
+```
+
+Then paste the puzzle's example into `files/example.txt` and your input into `files/sample.txt`.
+
 ## Running
 
 Work from inside the year you care about — every `mix` command is scoped to that umbrella:
 
 ```sh
-cd 2025
+cd 2026
 mix compile
 iex -S mix
 ```
