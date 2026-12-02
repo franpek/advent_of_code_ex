@@ -49,7 +49,7 @@ App naming changed over the years and has been left as it was in each original r
 
 | Year | Puzzles | Last solved | Project |
 | ---- | ------- | ----------- | ------- |
-| 2026 | days 1–2 | day 2, part 1 | [`2026/`](2026) |
+| 2026 | days 1–2 | day 2, part 2 | [`2026/`](2026) |
 | 2025 | days 1–10 | day 10, part 1 | [`2025/`](2025) |
 | 2024 | days 1–11 | day 11, part 1 | [`2024/`](2024) |
 | 2023 | days 1–9  | day 9          | [`2023/`](2023) |
